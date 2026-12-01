@@ -193,7 +193,8 @@ namespace OpenRPA
         }
         public bool SignalExternalCommandLineArgs(IList<string> args)
         {
-            nIcon_Click(null, null);
+            if (!Config.local.isagent)
+                nIcon_Click(null, null);
             RobotInstance.instance.ParseCommandLineArgs(args);
             return true;
         }

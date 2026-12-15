@@ -116,6 +116,7 @@ namespace OpenRPA.Activities
                 var lst = new System.Data.DataTable();
                 lst.Columns.Add("ID", typeof(string));
                 lst.Columns.Add("TEXT", typeof(string));
+                lst.Rows.Add(null, "None");
                 lst.Rows.Add("{LCONTROL}", "Left Control");
                 lst.Rows.Add("{LMENU}", "Left Menu\\Alt");
                 lst.Rows.Add("{LSHIFT}", "Left Shift");
